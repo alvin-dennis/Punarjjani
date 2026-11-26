@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     siteName: "Punarjjani",
     url: "https://punarjjani.vercel.app/",
     type: "website",
-    images: ["/assets/logo-cover.png"],
+    images: ["/assets/logo-cover.webp"],
   },
   icons: {
     icon: "/favicon.ico",

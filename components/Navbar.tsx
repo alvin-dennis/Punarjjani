@@ -153,7 +153,7 @@ export default function Navbar() {
 
           <div className="flex flex-col items-center gap-4">
             <Image
-              src="/assets/donate/qr.png"
+              src="/assets/donate/qr.webp"
               alt="Donate QR Code"
               width={220}
               height={220}

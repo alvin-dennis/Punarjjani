@@ -27,6 +27,26 @@ export const hero = {
   },
   programs: [
     {
+      image: "/assets/events/website-launch.webp",
+      category: "Event",
+      title: "Punarjjani Website Launch",
+    },
+    {
+      image: "/assets/events/play-therapy-unit.webp",
+      category: "Initiative",
+      title: "Paediatric Play Therapy Unit Renovation",
+    },
+    {
+      image: "/assets/events/wheels-of-care.webp",
+      category: "Donation",
+      title: "Wheels of Care",
+    },
+    {
+      image: "/assets/events/backpack-of-dreams.webp",
+      category: "Donation",
+      title: "Backpack of Dreams",
+    },
+    {
       image: "/assets/events/sparsham-6.0.webp",
       category: "Events",
       title: "Sparsham 6.0",
@@ -93,42 +113,42 @@ export const initiatives = [
   {
     id: 1,
     title: "Palliative Care Wing (Arikil)",
-    imageSrc: "/assets/initiatives/arikil.png",
+    imageSrc: "/assets/initiatives/arikil.webp",
     description:
       "This wing focuses on holistic approach by providing comfort and supporting the physical, emotional and spitirual needs of the patient and their families to improve their quality of life.",
   },
   {
     id: 2,
     title: "Paediatrics",
-    imageSrc: "/assets/initiatives/paediatrics.png",
+    imageSrc: "/assets/initiatives/paediatrics.webp",
     description:
       "This wing aims to nurture the physical, emotional and developmental well-being of every child in distress by reminding them that they are not alone in the world.",
   },
   {
     id: 3,
     title: "Blood Wing",
-    imageSrc: "/assets/initiatives/blood-wing.png",
+    imageSrc: "/assets/initiatives/blood-wing.webp",
     description:
       "Through education, motivation and mobilization of healthy blood donors, the blood wing bridges the gap between the blood donors and the recepients.",
   },
   {
     id: 4,
     title: "Drug Wing",
-    imageSrc: "/assets/initiatives/drug-wing.png",
+    imageSrc: "/assets/initiatives/drug-wing.webp",
     description:
       "This wing ensures that the medicines are available for underpriviledged patients at free of cost.",
   },
   {
     id: 5,
     title: "Gift of Giving",
-    imageSrc: "/assets/initiatives/gog.png",
+    imageSrc: "/assets/initiatives/gog.webp",
     description:
       "This wing facilitates and motivates individuals to include the needy patients in the celebrations of their special occasions like birthdays with their generous contributions.",
   },
   {
     id: 6,
     title: "Hair 2 Care",
-    imageSrc: "/assets/initiatives/hair2care.png",
+    imageSrc: "/assets/initiatives/hair2care.webp",
     description:
       "This wing has, and will continue to elevate the quality of life of warriors fighting with cancer by providing wigs free of cost with the hairs procured through voluntary hair donations.",
     email: "hair2care2025@gmail.com",
@@ -136,7 +156,7 @@ export const initiatives = [
   {
     id: 7,
     title: "Feathers",
-    imageSrc: "/assets/initiatives/feathers.png",
+    imageSrc: "/assets/initiatives/feathers.webp",
     description:
       "This wing aims to provide essential clothing and garments to emergency and underpriviledged patients.",
   },
@@ -190,6 +210,14 @@ export const testimonials = [
     quote:
       "Punarjani has been a constant light in my journey, shaping me not only into a better doctor but also into a more compassionate human being. Serving others through Punarjani touched my heart deeply, helping me grow emotionally and teaching me the true meaning of kindness and selfless service. Every experience reminded me why I chose medicine—to heal, to listen, and to stand by those in need. The lessons I learned here will stay with me forever, guiding both my personal life and my medical career.",
   },
+  {
+    name: "Hanih PC",
+    role: "Former President",
+    exp: "2025-26",
+    image: "/assets/testimonials/hanih.webp",
+    quote:
+      "The vision behind creating Punarjjani's website was to make our organisation more visible and accessible to patients in need, ensuring that no genuine beneficiary misses the support we can offer. I hope this platform becomes a bridge between those who need help and those willing to provide it. May Punarjjani continue to grow, reach further, and remain a source of hope for every patient in need.",
+  },
 ];
 
 export const team = {
@@ -198,63 +226,63 @@ export const team = {
       id: 1,
       name: "Dr. Baburaj",
       role: "HOD, Anaesthesia",
-      image: "/assets/team/advisors/Dr.Baburaj.png",
+      image: "/assets/team/advisors/Dr.Baburaj.webp",
     },
     {
       id: 2,
       name: "Dr. Janaki",
       role: "Professor, Paediatrics",
-      image: "/assets/team/advisors/Dr.Janaki.png",
+      image: "/assets/team/advisors/Dr.Janaki.webp",
     },
     {
       id: 3,
       name: "Dr. Reshmi",
       role: "Associate Professor, OBG",
-      image: "/assets/team/advisors/Dr.Resmy.png",
+      image: "/assets/team/advisors/Dr.Resmy.webp",
     },
     {
       id: 4,
       name: "Dr. Sarin",
       role: "Associate Professor, Dermatology",
-      image: "/assets/team/advisors/Dr.Sarin.png",
+      image: "/assets/team/advisors/Dr.Sarin.webp",
     },
     {
       id: 5,
       name: "Dr. Sreekumar",
       role: "HOD, Surgery",
-      image: "/assets/team/advisors/Dr.Sreekumar.png",
+      image: "/assets/team/advisors/Dr.Sreekumar.webp",
     },
   ],
   executives: [
     {
       id: 1,
-      name: "Hanih PC",
+      name: "Sibhathulla",
       role: "President",
-      image: "/assets/team/executives/Hanih.png",
+      image: "/assets/team/executives/sibhathulla.webp",
     },
     {
       id: 2,
-      name: "Aza",
-      role: "Secretary",
-      image: "/assets/team/executives/Aza.png",
+      name: "Basil Mahmood",
+      role: "Vice President",
+      image: "/assets/team/executives/basil.webp",
     },
     {
       id: 3,
-      name: "Medha",
-      role: "Vice President",
-      image: "/assets/team/executives/Medha.png",
+      name: "Medha Sagar",
+      role: "Secretary",
+      image: "/assets/team/executives/medha.webp",
     },
     {
       id: 4,
-      name: "Sibhathulla",
+      name: "Adithyan PR",
       role: "Joint Secretary",
-      image: "/assets/team/executives/Sibhathulla.png",
+      image: "/assets/team/executives/adithyan.webp",
     },
     {
       id: 5,
-      name: "Simil",
+      name: "Nihal Mohammed",
       role: "Treasurer",
-      image: "/assets/team/executives/Simil.png",
+      image: "/assets/team/executives/nihal.webp",
     },
   ],
 };

@@ -40,7 +40,7 @@ export default function About() {
             >
               <Image
                 src="/assets/logo.svg"
-                alt="Punarjani Project Logo - Symbol of Rebirth"
+                alt="Punarjjani Project Logo - Symbol of Rebirth"
                 width={250}
                 height={250}
                 className="object-contain"

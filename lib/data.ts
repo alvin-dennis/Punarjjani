@@ -96,7 +96,7 @@ export const hero = {
 };
 
 export const about = {
-  heading: "Our Vision: The Punarjani Mission",
+  heading: "Our Vision: The Punarjjani Mission",
   subHeading: "A New Beginning Through Collaboration",
   paragraphs: [
     "PUNARJJANI is a charitable initiative under Students of Government Medical College Thrissur, dedicated to providing medical care and support to underprivileged patients. Rooted in the values of compassion and the spirit of the Hippocratic Oath, it brings together doctors, students, and volunteers to restore health, dignity, and hope to those in need." ,
@@ -164,8 +164,8 @@ export const initiatives = [
 
 
 export const stats: Stat[] = [
-    { id: 1, value: 22, label: "Years of dedicated service" },
-    { id: 2, value: 450000, label: "worth of annual medical and charitable services" },
+    { id: 1, value: 23, label: "Years of dedicated service" },
+    { id: 2, value: 825000, label: "worth of annual medical and charitable services" },
     { id: 3, value: 15, label: "medical camps providing free medical care and awareness" },
 ];
 
@@ -192,7 +192,7 @@ export const testimonials = [
     exp: "Former staff adviser",
     image: "/assets/testimonials/sheela.webp",
     quote:
-      "I am privileged to have been associated with Team Punarjani of GMC Thrissur as a staff advisor for several years. Their compassion-driven initiatives, especially in Paediatrics—such as Appoopanthadi, Chithrashalabham, and Pancharamuttayi—beautifully reflect how students become caring companions to children with chronic illnesses. May this spirit of empathy continue to grow and inspire,It has been truly heart-warming to collaborate with them and witness the diverse programs they have successfully conducted.",
+      "I am privileged to have been associated with Team Punarjjani of GMC Thrissur as a staff advisor for several years. Their compassion-driven initiatives, especially in Paediatrics—such as Appoopanthadi, Chithrashalabham, and Pancharamuttayi—beautifully reflect how students become caring companions to children with chronic illnesses. May this spirit of empathy continue to grow and inspire,It has been truly heart-warming to collaborate with them and witness the diverse programs they have successfully conducted.",
   },
   {
     name: "Dr. Sujith Joseph Bunglavan",
@@ -208,7 +208,7 @@ export const testimonials = [
     exp: "Former President",
     image: "/assets/testimonials/anees.webp",
     quote:
-      "Punarjani has been a constant light in my journey, shaping me not only into a better doctor but also into a more compassionate human being. Serving others through Punarjani touched my heart deeply, helping me grow emotionally and teaching me the true meaning of kindness and selfless service. Every experience reminded me why I chose medicine—to heal, to listen, and to stand by those in need. The lessons I learned here will stay with me forever, guiding both my personal life and my medical career.",
+      "Punarjjani has been a constant light in my journey, shaping me not only into a better doctor but also into a more compassionate human being. Serving others through Punarjjani touched my heart deeply, helping me grow emotionally and teaching me the true meaning of kindness and selfless service. Every experience reminded me why I chose medicine—to heal, to listen, and to stand by those in need. The lessons I learned here will stay with me forever, guiding both my personal life and my medical career.",
   },
   {
     name: "Hanih PC",

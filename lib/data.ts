@@ -212,8 +212,8 @@ export const testimonials = [
   },
   {
     name: "Hanih PC",
-    role: "Former President",
-    exp: "2025-26",
+    role: "2022 Batch",
+    exp: "Former President",
     image: "/assets/testimonials/hanih.webp",
     quote:
       "The vision behind creating Punarjjani's website was to make our organisation more visible and accessible to patients in need, ensuring that no genuine beneficiary misses the support we can offer. I hope this platform becomes a bridge between those who need help and those willing to provide it. May Punarjjani continue to grow, reach further, and remain a source of hope for every patient in need.",
@@ -223,31 +223,25 @@ export const testimonials = [
 export const team = {
   advisors: [
     {
-      id: 1,
-      name: "Dr. Baburaj",
-      role: "HOD, Anaesthesia",
-      image: "/assets/team/advisors/Dr.Baburaj.webp",
-    },
-    {
-      id: 2,
+      id: 11,
       name: "Dr. Janaki",
       role: "Professor, Paediatrics",
       image: "/assets/team/advisors/Dr.Janaki.webp",
     },
     {
-      id: 3,
+      id: 2,
       name: "Dr. Reshmi",
       role: "Associate Professor, OBG",
       image: "/assets/team/advisors/Dr.Resmy.webp",
     },
     {
-      id: 4,
+      id: 3,
       name: "Dr. Sarin",
       role: "Associate Professor, Dermatology",
       image: "/assets/team/advisors/Dr.Sarin.webp",
     },
     {
-      id: 5,
+      id: 4,
       name: "Dr. Sreekumar",
       role: "HOD, Surgery",
       image: "/assets/team/advisors/Dr.Sreekumar.webp",

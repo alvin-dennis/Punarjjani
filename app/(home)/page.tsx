@@ -6,6 +6,7 @@ import Initiatives from "@/app/(home)/_components/Initiatives";
 import Stats from "@/app/(home)/_components/Stats";
 import Testimonials from "@/app/(home)/_components/Testimonials";
 import Team from "@/app/(home)/_components/Team";
+import Trust from "@/app/(home)/_components/Trust";
 import BackToTop from "@/components/BacktoTop";
 
 const BLUR_FADE_DELAY = 0.04;
@@ -37,6 +38,10 @@ export default function Home() {
 
       <BlurFade delay={BLUR_FADE_DELAY * 12}>
         <Team />
+      </BlurFade>
+
+      <BlurFade delay={BLUR_FADE_DELAY * 14}>
+        <Trust />
       </BlurFade>
       <div className="fixed z-10">
         <BackToTop />

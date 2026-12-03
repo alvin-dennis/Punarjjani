@@ -6,7 +6,29 @@ export const navItems: NavItem[] = [
   { label: "Initiatives", href: "/#initiatives" },
   { label: "Statistics", href: "/#stats" },
   { label: "Team", href: "/team" },
+  { label: "Audit Reports", href: "/auditreports" },
 ];
+
+// To add a report: drop the PDF in public/docs/ and add an entry to `reports` (newest first).
+export const auditReports = {
+  heading: "Audit Reports",
+  description:
+    "Transparency is at the heart of Punarjjani. Our accounts are independently audited, and the reports are published here for everyone.",
+  reports: [
+    { title: "Punarjjani Charity Audit Report", href: "/docs/audit-report.pdf" },
+  ],
+};
+
+export const trust = {
+  heading: "Trust & Transparency",
+  subHeading:
+    "Every rupee you give is accounted for. Review our audited financials and policies.",
+  links: [
+    { label: "Audit Reports", href: "/auditreports" },
+    { label: "Terms of Use", href: "/termsandconditions" },
+    { label: "Refund Policy", href: "/refundpolicy" },
+  ],
+};
 
 export const ctaButton: NavItem = {
   label: "Donate",
